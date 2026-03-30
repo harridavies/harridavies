@@ -6,7 +6,7 @@ I build high-performance infrastructure to bridge the gap between low-level hard
 
 ## 🛠️ The Technical Core
 > *"Controlling complexity is the essence of computer programming."* — Brian Kernighan
-> 
+
 I specialise in the intersection of **low-latency systems** and **AI orchestration**.
 
 - **Systems Programming:** C++23 and Python with a focus on kernel-bypass (AF_XDP), zero-copy data planes, and NUMA-aware memory management.  
@@ -49,9 +49,9 @@ A C++23 logic layer for compound semiconductor interconnects designed for sub-mi
 
 ## 📫 Get In Touch
 
-- [LinkedIn] (linkedin.com/in/harri-davies/)
-- [Portfolio] (harridavies.com) 
-- [Email] (harridavies03@gmail.com)
+- **LinkedIn:** [linkedin.com/in/harri-davies/](https://linkedin.com/in/harri-davies/)
+- **Portfolio:** [harridavies.com](https://harridavies.com)
+- **Email:** [harridavies03@gmail.com](mailto:harridavies03@gmail.com)
 
 ---
 
